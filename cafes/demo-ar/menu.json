@@ -1,0 +1,103 @@
+{
+  "name": "مدار",
+  "tagline": "قهوة مختصة ومخبوزات طازجة",
+  "theme": "light",
+  "dir": "rtl",
+  "accentColor": "#c97a2b",
+  "currency": "ج.م",
+  "hours": "8:00 ص – 1:00 ص",
+  "wifi": "MadarCafe2026",
+  "instagram": "madar.coffee.eg",
+  "phone": "01001234567",
+  "footerNote": "جميع الأسعار شاملة الضريبة.",
+  "categories": [
+    {
+      "icon": "☕",
+      "title": "القهوة الساخنة",
+      "items": [
+        {
+          "name": "إسبريسو",
+          "desc": "تحميص داكن من بن برازيلي",
+          "image": "https://images.pexels.com/photos/4736078/pexels-photo-4736078.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "sizes": [
+            { "label": "سنجل", "price": 45 },
+            { "label": "دبل", "price": 60 }
+          ]
+        },
+        {
+          "name": "سبانش لاتيه",
+          "desc": "إسبريسو مع حليب مكثف محلى",
+          "badge": "الأكثر طلباً",
+          "image": "https://images.pexels.com/photos/29112474/pexels-photo-29112474.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 85
+        },
+        {
+          "name": "فلات وايت",
+          "desc": "دبل شوت إسبريسو مع طبقة فوم ناعمة",
+          "image": "https://images.pexels.com/photos/34902483/pexels-photo-34902483.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 75
+        },
+        {
+          "name": "قهوة تركي",
+          "desc": "بن محوج أو سادة، تحضير تقليدي",
+          "image": "https://images.pexels.com/photos/34379867/pexels-photo-34379867.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "icon": "🧊",
+      "title": "المشروبات الباردة",
+      "items": [
+        {
+          "name": "آيس أمريكانو",
+          "desc": "دبل شوت إسبريسو مع ماء بارد وثلج",
+          "image": "https://images.pexels.com/photos/13302015/pexels-photo-13302015.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 65
+        },
+        {
+          "name": "آيس كراميل ماكياتو",
+          "desc": "حليب بارد وإسبريسو مع صوص كراميل مملح",
+          "badge": "مميز",
+          "image": "https://images.pexels.com/photos/37094130/pexels-photo-37094130.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "sizes": [
+            { "label": "وسط", "price": 85 },
+            { "label": "كبير", "price": 105 }
+          ]
+        },
+        {
+          "name": "آيس ماتشا لاتيه",
+          "desc": "ماتشا ياباني مع حليب بارد وثلج",
+          "badge": "جديد",
+          "image": "https://images.pexels.com/photos/33792891/pexels-photo-33792891.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 105
+        }
+      ]
+    },
+    {
+      "icon": "🥐",
+      "title": "المخبوزات والحلويات",
+      "items": [
+        {
+          "name": "كرواسون بالزبدة",
+          "desc": "مخبوز طازج يومياً بالزبدة الطبيعية",
+          "image": "https://images.pexels.com/photos/31079905/pexels-photo-31079905.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 65
+        },
+        {
+          "name": "سان سيباستيان تشيز كيك",
+          "desc": "تُقدم مع صوص شوكولاتة بلجيكي دافئ",
+          "badge": "الأكثر طلباً",
+          "image": "https://images.pexels.com/photos/25746354/pexels-photo-25746354.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 135
+        },
+        {
+          "name": "براوني شوكولاتة",
+          "desc": "براوني دافئ بالشوكولاتة الداكنة وعين الجمل",
+          "image": "https://images.pexels.com/photos/33312981/pexels-photo-33312981.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 80
+        }
+      ]
+    }
+  ]
+}

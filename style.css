@@ -56,16 +56,22 @@ body {
 .hero-inner {
   max-width: 960px;
   margin: 0 auto;
-  padding: 28px 18px 24px;
+  padding: 24px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hero-top {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 
 .logo-wrap {
-  width: 72px;
-  height: 72px;
-  border-radius: 18px;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
   background: var(--surface);
   border: 1px solid var(--border);
   overflow: hidden;
@@ -87,7 +93,7 @@ body {
 }
 
 .logo-fallback {
-  font-size: 1.45rem;
+  font-size: 1.35rem;
   font-weight: 800;
   color: var(--accent);
   letter-spacing: 0.04em;
@@ -98,7 +104,7 @@ body {
 }
 
 .hero-text h1 {
-  font-size: clamp(1.85rem, 6.5vw, 2.75rem);
+  font-size: clamp(1.75rem, 6.2vw, 2.75rem);
   font-weight: 800;
   line-height: 1.12;
   letter-spacing: -0.025em;
@@ -106,23 +112,23 @@ body {
 
 .tagline {
   color: var(--text-muted);
-  font-size: 0.94rem;
-  margin-top: 6px;
+  font-size: 0.9rem;
+  margin-top: 4px;
 }
 
 .meta-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
+  justify-content: flex-start;
+  gap: 6px;
 }
 
 .meta-pill {
   font-size: 0.76rem;
   color: var(--text-muted);
   background: var(--pill-bg);
-  border: 1px solid var(--border);
-  padding: 4px 10px;
+  border: none;
+  padding: 5px 10px;
   border-radius: 999px;
   text-decoration: none;
 }
@@ -259,7 +265,7 @@ body {
 }
 
 .section-count {
-  font-size: 0.78rem;
+  font-size: 0rem;
   color: var(--text-muted);
 }
 
