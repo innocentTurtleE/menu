@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="logo-wrap" id="logo-wrap">
+          <img id="cafe-logo" alt="Cafe logo" />
+          <span id="logo-fallback" class="logo-fallback" aria-hidden="true"></span>
+        </div>
+        <div class="hero-text">
+          <h1 id="cafe-name">Loading menu...</h1>
+          <p id="cafe-tagline" class="tagline"></p>
+          <div id="cafe-meta" class="meta-pills"></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="sticky-controls" id="controls">
+      <div class="controls-inner">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search menu..."
+            autocomplete="off"
+          />
+        </div>
+        <nav class="category-bar" id="category-bar" aria-label="Menu categories"></nav>
+      </div>
+    </div>
+
+    <main class="menu-main" id="menu-container">
+      <div class="status-box">Loading menu...</div>
+    </main>
+
+    <footer class="site-footer" id="cafe-footer"></footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
