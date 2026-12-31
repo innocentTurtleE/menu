@@ -76,13 +76,13 @@ function renderMeta(data) {
 }
 
 function renderCategories(categories, isRtl) {
-  const allLabel = isRtl ? "الكل" : "All";
+  const allLabel = isRtl ? "✨ الكل" : "✨ All";
   const buttons = [
     `<button class="cat-btn ${activeCategory === "ALL" ? "active" : ""}" data-cat="ALL">${allLabel}</button>`,
-    ...categories.map(
-      (cat, idx) =>
-        `<button class="cat-btn ${activeCategory === String(idx) ? "active" : ""}" data-cat="${idx}">${escapeHtml(cat.title)}</button>`
-    ),
+    ...categories.map((cat, idx) => {
+      const iconHtml = cat.icon ? `<span class="cat-emoji">${escapeHtml(cat.icon)}</span>` : "";
+      return `<button class="cat-btn ${activeCategory === String(idx) ? "active" : ""}" data-cat="${idx}">${iconHtml}${escapeHtml(cat.title)}</button>`;
+    }),
   ];
 
   elements.categoryBar.innerHTML = buttons.join("");
@@ -140,10 +140,17 @@ function renderMenu() {
 
       if (filteredItems.length === 0) return "";
 
+      const iconHtml = cat.icon ? `<span class="cat-emoji">${escapeHtml(cat.icon)}</span>` : "";
+
       const cardsHtml = filteredItems
-        .map(
-          (item) => `
+        .map((item) => {
+          const thumbHtml = item.image
+            ? `<img class="item-thumb" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" loading="lazy" onerror="this.style.display='none'" />`
+            : "";
+
+          return `
           <article class="item-card">
+            ${thumbHtml}
             <div class="item-info">
               <div class="item-title-row">
                 <h3 class="item-name">${escapeHtml(item.name)}</h3>
@@ -154,14 +161,14 @@ function renderMenu() {
             <div class="item-price-col">
               ${renderPrice(item, currency)}
             </div>
-          </article>`
-        )
+          </article>`;
+        })
         .join("");
 
       return `
         <section class="menu-section">
           <div class="section-header">
-            <h2 class="section-title">${escapeHtml(cat.title)}</h2>
+            <h2 class="section-title">${iconHtml}${escapeHtml(cat.title)}</h2>
             <span class="section-count">${filteredItems.length}</span>
           </div>
           <div class="items-grid">${cardsHtml}</div>
@@ -177,7 +184,6 @@ function renderMenu() {
 
 async function init() {
   try {
-    // Cache-busting query ensures live updates at the cafe appear immediately
     const res = await fetch(`./cafes/${cafeSlug}/menu.json?v=${Date.now()}`);
     if (!res.ok) throw new Error("Menu not found");
 
