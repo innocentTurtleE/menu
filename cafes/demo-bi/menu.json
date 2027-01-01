@@ -20,8 +20,8 @@
           "desc": "Brazilian dark roast · تحميص داكن من بن برازيلي",
           "image": "https://images.pexels.com/photos/4736078/pexels-photo-4736078.jpeg?auto=compress&cs=tinysrgb&w=300",
           "sizes": [
-            { "label": "Sgl · سنجل", "price": 45 },
-            { "label": "Dbl · دبل", "price": 60 }
+            { "label": "سنجل", "price": 45 },
+            { "label": "دبل", "price": 60 }
           ]
         },
         {
