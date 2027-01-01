@@ -1,48 +1,89 @@
 {
-  "name": "Midnight Brew (Test)",
-  "tagline": "Live Termux Push Test — It Works!",
-  "theme": "dark",
+  "name": "Ember Burger Co.",
+  "tagline": "Smashed Beef Burgers, Loaded Fries & Shakes",
+  "theme": "light",
   "dir": "ltr",
-  "accentColor": "#22c55e",
+  "accentColor": "#dc2626",
   "currency": "EGP",
-  "hours": "24 Hours · Test Mode",
-  "wifi": "TermuxPushOK",
-  "instagram": "midnightbrew.eg",
-  "phone": "01001234567",
-  "footerNote": "Updated live from Termux on phone.",
+  "hours": "12:00 PM – 2:00 AM",
+  "wifi": "EmberGuest2027",
+  "instagram": "emberburger.eg",
+  "phone": "01098765432",
+  "footerNote": "All prices include VAT. · جميع الأسعار شاملة الضريبة.",
   "categories": [
     {
-      "icon": "🧪",
-      "title": "Test Specials · تجارب",
+      "icon": "🍔",
+      "title": "Burgers · البرجر",
       "items": [
         {
-          "name": "Test Espresso · إسبريسو تجريبي",
-          "desc": "If you see this in green, Termux push worked · لو شايف ده بالأخضر يبقى التحديث اشتغل",
-          "badge": "LIVE TEST",
-          "image": "https://images.pexels.com/photos/4736078/pexels-photo-4736078.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "name": "Classic Smash · كلاسيك سماش",
+          "desc": "Smashed beef, cheddar, lettuce, tomato & house sauce · لحم سماش، شيدر، خس، طماطم وصوص خاص",
+          "badge": "Best Seller · الأكثر طلباً",
+          "image": "https://images.pexels.com/photos/30500744/pexels-photo-30500744.jpeg?auto=compress&cs=tinysrgb&w=300",
           "sizes": [
-            { "label": "Sgl · سنجل", "price": 99 },
-            { "label": "Dbl · دبل", "price": 199 }
+            { "label": "Sgl · سنجل", "price": 145 },
+            { "label": "Dbl · دبل", "price": 195 }
           ]
         },
         {
-          "name": "Mint Matcha · ماتشا بالنعناع",
-          "desc": "Cold Japanese matcha with fresh mint · ماتشا ياباني بارد بالنعناع",
-          "badge": "NEW · جديد",
-          "image": "https://images.pexels.com/photos/33792891/pexels-photo-33792891.jpeg?auto=compress&cs=tinysrgb&w=300",
-          "price": 120
+          "name": "Smokehouse Double · سموك هاوس دبل",
+          "desc": "Double beef patty, melted cheese & smoky BBQ glaze · قطعتين لحم، جبنة ذائبة وصوص باربكيو مدخن",
+          "badge": "Popular · مميز",
+          "image": "https://images.pexels.com/photos/20722044/pexels-photo-20722044.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 215
+        },
+        {
+          "name": "Crispy Chicken · كريسبي تشيكن",
+          "desc": "Fried chicken breast, lettuce & garlic mayo · صدر دجاج مقرمش، خس ومايونيز بالثوم",
+          "image": "https://images.pexels.com/photos/34407494/pexels-photo-34407494.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 155
         }
       ]
     },
     {
-      "icon": "🥐",
-      "title": "Bakery · المخبوزات",
+      "icon": "🍟",
+      "title": "Fries & Sides · البطاطس والمقبلات",
       "items": [
         {
-          "name": "Butter Croissant · كرواسون بالزبدة",
-          "desc": "Baked fresh daily · مخبوز طازج يومياً",
-          "image": "https://images.pexels.com/photos/31079905/pexels-photo-31079905.jpeg?auto=compress&cs=tinysrgb&w=300",
-          "price": 70
+          "name": "Loaded Beef Fries · لودد فرايز باللحم",
+          "desc": "Crispy fries topped with spiced minced beef & cheddar · بطاطس مقرمشة مع لحم مفروم متبل وصوص شيدر",
+          "badge": "Best Seller · الأكثر طلباً",
+          "image": "https://images.pexels.com/photos/30500755/pexels-photo-30500755.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 135
+        },
+        {
+          "name": "Classic Fries · بطاطس مقلية",
+          "desc": "Golden skin-on fries served with ketchup · بطاطس ذهبية مقرمشة تُقدم مع كاتشب",
+          "image": "https://images.pexels.com/photos/28992238/pexels-photo-28992238.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "sizes": [
+            { "label": "M · وسط", "price": 55 },
+            { "label": "L · كبير", "price": 75 }
+          ]
+        },
+        {
+          "name": "Onion Rings · حلقات بصل",
+          "desc": "Golden battered onion rings with ranch dip · حلقات بصل مقرمشة مع صوص رانش",
+          "image": "https://images.pexels.com/photos/8880738/pexels-photo-8880738.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 65
+        }
+      ]
+    },
+    {
+      "icon": "🥤",
+      "title": "Shakes & Drinks · المشروبات",
+      "items": [
+        {
+          "name": "Chocolate Milkshake · ميلك شيك شوكولاتة",
+          "desc": "Thick Belgian chocolate shake with whipped cream · ميلك شيك شوكولاتة بلجيكي مع كريمة مخفوقة",
+          "badge": "New · جديد",
+          "image": "https://images.pexels.com/photos/6895931/pexels-photo-6895931.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 95
+        },
+        {
+          "name": "Classic Lime Mojito · موهيتو ليمون ونعناع",
+          "desc": "Fresh mint, lime wedges & chilled soda · نعناع طازج، ليمون وصودا باردة",
+          "image": "https://images.pexels.com/photos/27905882/pexels-photo-27905882.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 75
         }
       ]
     }
