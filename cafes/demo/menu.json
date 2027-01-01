@@ -1,0 +1,102 @@
+{
+  "name": "Roast House Café",
+  "tagline": "Specialty Coffee, Cold Brew & Fresh Bakery",
+  "theme": "dark",
+  "dir": "ltr",
+  "accentColor": "#d4955a",
+  "currency": "EGP",
+  "hours": "8:00 AM – 1:00 AM",
+  "wifi": "RoastHouse2026",
+  "instagram": "roasthouse.eg",
+  "footerNote": "All prices include VAT. Please inform our staff of any allergies.",
+  "categories": [
+    {
+      "icon": "☕",
+      "title": "Hot Coffee",
+      "items": [
+        {
+          "name": "Espresso",
+          "desc": "Rich single-origin Brazilian dark roast",
+          "image": "https://images.pexels.com/photos/4736078/pexels-photo-4736078.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "sizes": [
+            { "label": "Single", "price": 45 },
+            { "label": "Double", "price": 60 }
+          ]
+        },
+        {
+          "name": "Spanish Latte",
+          "desc": "Velvety espresso layered with sweetened condensed milk",
+          "badge": "Best Seller",
+          "image": "https://images.pexels.com/photos/29112474/pexels-photo-29112474.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 85
+        },
+        {
+          "name": "Flat White",
+          "desc": "Double ristretto with silky steamed microfoam",
+          "image": "https://images.pexels.com/photos/34902483/pexels-photo-34902483.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 75
+        },
+        {
+          "name": "Turkish Coffee",
+          "desc": "Traditional slow-brewed medium or dark roast",
+          "image": "https://images.pexels.com/photos/34379867/pexels-photo-34379867.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "icon": "🧊",
+      "title": "Iced Drinks",
+      "items": [
+        {
+          "name": "Iced Americano",
+          "desc": "Double shot over crystal ice and cold filtered water",
+          "image": "https://images.pexels.com/photos/13302015/pexels-photo-13302015.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 65
+        },
+        {
+          "name": "Iced Caramel Macchiato",
+          "desc": "Chilled milk, espresso, and house-made salted caramel",
+          "badge": "Popular",
+          "image": "https://images.pexels.com/photos/37094130/pexels-photo-37094130.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "sizes": [
+            { "label": "Regular", "price": 85 },
+            { "label": "Large", "price": 105 }
+          ]
+        },
+        {
+          "name": "Iced Matcha Latte",
+          "desc": "Ceremonial Japanese matcha whisked over milk & ice",
+          "badge": "New",
+          "image": "https://images.pexels.com/photos/33792891/pexels-photo-33792891.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 105
+        }
+      ]
+    },
+    {
+      "icon": "🥐",
+      "title": "Desserts & Bakery",
+      "items": [
+        {
+          "name": "Butter Croissant",
+          "desc": "Flaky French-style croissant baked fresh every morning",
+          "image": "https://images.pexels.com/photos/31079905/pexels-photo-31079905.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 65
+        },
+        {
+          "name": "San Sebastian Cheesecake",
+          "desc": "Burnt Basque cheesecake served with warm Belgian chocolate",
+          "badge": "Best Seller",
+          "image": "https://images.pexels.com/photos/25746354/pexels-photo-25746354.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 135
+        },
+        {
+          "name": "Fudge Brownie",
+          "desc": "Warm dark chocolate brownie with walnut crunch",
+          "image": "https://images.pexels.com/photos/33312981/pexels-photo-33312981.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 80
+        }
+      ]
+    }
+  ]
+}
