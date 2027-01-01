@@ -1,0 +1,103 @@
+{
+  "name": "Roast House Café",
+  "tagline": "Specialty Coffee, Cold Brew & Fresh Bakery",
+  "theme": "dark",
+  "dir": "ltr",
+  "accentColor": "#d4955a",
+  "currency": "EGP",
+  "hours": "8:00 AM – 1:00 AM",
+  "wifi": "RoastHouse2026",
+  "instagram": "roasthouse.eg",
+  "phone": "01001234567",
+  "footerNote": "All prices include VAT. · جميع الأسعار شاملة الضريبة.",
+  "categories": [
+    {
+      "icon": "☕",
+      "title": "Hot Coffee · القهوة الساخنة",
+      "items": [
+        {
+          "name": "Espresso · إسبريسو",
+          "desc": "Brazilian dark roast · تحميص داكن من بن برازيلي",
+          "image": "https://images.pexels.com/photos/4736078/pexels-photo-4736078.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "sizes": [
+            { "label": "Sgl · سنجل", "price": 45 },
+            { "label": "Dbl · دبل", "price": 60 }
+          ]
+        },
+        {
+          "name": "Spanish Latte · سبانش لاتيه",
+          "desc": "Espresso with sweetened condensed milk · إسبريسو مع حليب مكثف محلى",
+          "badge": "Best Seller · الأكثر طلباً",
+          "image": "https://images.pexels.com/photos/29112474/pexels-photo-29112474.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 85
+        },
+        {
+          "name": "Flat White · فلات وايت",
+          "desc": "Double shot espresso with microfoam · دبل شوت إسبريسو مع فوم ناعم",
+          "image": "https://images.pexels.com/photos/34902483/pexels-photo-34902483.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 75
+        },
+        {
+          "name": "Turkish Coffee · قهوة تركي",
+          "desc": "Plain or spiced traditional brew · بن سادة أو محوج",
+          "image": "https://images.pexels.com/photos/34379867/pexels-photo-34379867.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "icon": "🧊",
+      "title": "Iced Drinks · المشروبات الباردة",
+      "items": [
+        {
+          "name": "Iced Americano · آيس أمريكانو",
+          "desc": "Double shot espresso over cold water & ice · دبل شوت إسبريسو مع ماء بارد وثلج",
+          "image": "https://images.pexels.com/photos/13302015/pexels-photo-13302015.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 65
+        },
+        {
+          "name": "Iced Caramel Macchiato · آيس كراميل ماكياتو",
+          "desc": "Cold milk, espresso & salted caramel · حليب بارد وإسبريسو مع كراميل مملح",
+          "badge": "Popular · مميز",
+          "image": "https://images.pexels.com/photos/37094130/pexels-photo-37094130.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "sizes": [
+            { "label": "M · وسط", "price": 85 },
+            { "label": "L · كبير", "price": 105 }
+          ]
+        },
+        {
+          "name": "Iced Matcha Latte · آيس ماتشا لاتيه",
+          "desc": "Japanese matcha with cold milk & ice · ماتشا ياباني مع حليب بارد وثلج",
+          "badge": "New · جديد",
+          "image": "https://images.pexels.com/photos/33792891/pexels-photo-33792891.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 105
+        }
+      ]
+    },
+    {
+      "icon": "🥐",
+      "title": "Bakery & Desserts · المخبوزات والحلويات",
+      "items": [
+        {
+          "name": "Butter Croissant · كرواسون بالزبدة",
+          "desc": "Baked fresh daily with real butter · مخبوز طازج يومياً بالزبدة الطبيعية",
+          "image": "https://images.pexels.com/photos/31079905/pexels-photo-31079905.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 65
+        },
+        {
+          "name": "San Sebastian Cheesecake · سان سيباستيان تشيز كيك",
+          "desc": "Served with warm Belgian chocolate · تُقدم مع صوص شوكولاتة بلجيكي دافئ",
+          "badge": "Best Seller · الأكثر طلباً",
+          "image": "https://images.pexels.com/photos/25746354/pexels-photo-25746354.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 135
+        },
+        {
+          "name": "Fudge Brownie · براوني شوكولاتة",
+          "desc": "Warm dark chocolate brownie with walnuts · براوني دافئ بالشوكولاتة الداكنة وعين الجمل",
+          "image": "https://images.pexels.com/photos/33312981/pexels-photo-33312981.jpeg?auto=compress&cs=tinysrgb&w=300",
+          "price": 80
+        }
+      ]
+    }
+  ]
+}
