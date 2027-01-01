@@ -359,6 +359,10 @@ body {
 }
 
 .size-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 6px;
   font-size: 0.84rem;
   white-space: nowrap;
 }
@@ -366,12 +370,13 @@ body {
 .size-label {
   color: var(--text-muted);
   font-size: 0.76rem;
-  margin-inline-end: 6px;
+  unicode-bidi: isolate;
 }
 
 .size-price {
   font-weight: 700;
   color: var(--accent);
+  unicode-bidi: isolate;
 }
 
 /* Status & Footer */
